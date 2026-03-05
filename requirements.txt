@@ -2,5 +2,5 @@ pandas
 plotly
 requests
 numpy
-streamlit
+streamlit==1.37.0
 altair==4.2.2
