@@ -3,3 +3,4 @@ plotly
 requests
 numpy
 streamlit
+altair==4.2.2
