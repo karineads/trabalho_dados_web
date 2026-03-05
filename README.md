@@ -70,7 +70,7 @@ Nosso objetivo é revelar se o crescimento econômico tem sido acompanhado de **
 [Análise no Colab](https://colab.research.google.com/drive/1vX9JL7QK6hiZtbgBCq1BtdPiP9vrBwXy?usp=sharing)
 
  **Dashboard Streamlit:**  
-[Visualização Interativa](https://trabalhodados-rustsocgrjrnmyxwuttzss.streamlit.app/)
+[Visualização Interativa](https://programacaoparaweb.streamlit.app/)
 
 ---
 
