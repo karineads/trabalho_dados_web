@@ -94,4 +94,5 @@ Nosso objetivo é revelar se o crescimento econômico tem sido acompanhado de **
 
 O projeto conecta as **ODS 8 e 10**, mostrando que o desenvolvimento econômico sustentável precisa vir acompanhado de **políticas que garantam equidade**.  
 A análise busca contribuir com uma visão crítica e baseada em dados sobre a desigualdade regional no Brasil, estimulando reflexões sobre a qualidade do crescimento nacional.
+Com os nossos dados descobrimos que o Brasil demonstra que crescimento econômico e redução de desigualdades podem caminhar juntos. No entanto, os desafios regionais históricos exigem políticas persistentes e bem direcionadas para alcançarmos um desenvolvimento verdadeiramente sustentável e inclusivo.
 ```
